@@ -1,0 +1,29 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "functions": {
+    "api/**/*.js": {
+      "memory": 1024,
+      "maxDuration": 30,
+      "includeFiles": "public/docs/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/2ZUMI4LFKOHMHJR6AV", "destination": "/api/download?doc=2ZUMI4LFKOHMHJR6AV" },
+    { "source": "/2XP8T8PF0CU5WTTG17", "destination": "/api/download?doc=2XP8T8PF0CU5WTTG17" },
+    { "source": "/9IDGK5H5DJM700M1BB", "destination": "/api/download?doc=9IDGK5H5DJM700M1BB" },
+    { "source": "/6WURYIIM4UDRRY7RHQ", "destination": "/api/download?doc=6WURYIIM4UDRRY7RHQ" },
+    { "source": "/4PCDOY7G5IK18G0VRD", "destination": "/api/download?doc=4PCDOY7G5IK18G0VRD" },
+    { "source": "/271VZUXMLQ56T33IT1", "destination": "/api/download?doc=271VZUXMLQ56T33IT1" },
+    { "source": "/6ML8HS2KW3VLRWVB4D", "destination": "/api/download?doc=6ML8HS2KW3VLRWVB4D" },
+    { "source": "/DMEIKYYBGSJWUSBK4P", "destination": "/api/download?doc=DMEIKYYBGSJWUSBK4P" },
+    { "source": "/api/2ZUMI4LFKOHMHJR6AV", "destination": "/api/download?doc=2ZUMI4LFKOHMHJR6AV" },
+    { "source": "/api/2XP8T8PF0CU5WTTG17", "destination": "/api/download?doc=2XP8T8PF0CU5WTTG17" },
+    { "source": "/api/9IDGK5H5DJM700M1BB", "destination": "/api/download?doc=9IDGK5H5DJM700M1BB" },
+    { "source": "/api/6WURYIIM4UDRRY7RHQ", "destination": "/api/download?doc=6WURYIIM4UDRRY7RHQ" },
+    { "source": "/api/4PCDOY7G5IK18G0VRD", "destination": "/api/download?doc=4PCDOY7G5IK18G0VRD" },
+    { "source": "/api/271VZUXMLQ56T33IT1", "destination": "/api/download?doc=271VZUXMLQ56T33IT1" },
+    { "source": "/api/6ML8HS2KW3VLRWVB4D", "destination": "/api/download?doc=6ML8HS2KW3VLRWVB4D" },
+    { "source": "/api/DMEIKYYBGSJWUSBK4P", "destination": "/api/download?doc=DMEIKYYBGSJWUSBK4P" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "christmas-holiday-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Christmas holiday information dashboard with an OS-aware document download endpoint (Express on Vercel).",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20.x"
+  },
+  "keywords": [
+    "vercel",
+    "express",
+    "christmas",
+    "docx",
+    "zip"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "docx": "^9.20.0",
+    "express": "^5.3.0",
+    "fast-xml-parser": "^5.12.1",
+    "jszip": "^3.10.2"
+  }
+}
